@@ -16,5 +16,8 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
-        // Mi nueva funcionalidad.   }
+    }
 }
+
+// Mi nueva funcionalidad.
+// Ajuste final para el Pull Request
